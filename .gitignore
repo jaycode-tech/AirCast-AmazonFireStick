@@ -1,0 +1,29 @@
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+
+# Native CMake / NDK build outputs
+.cxx/
+app/.cxx/
+*.o
+*.a
+*.so
+
+# Local SDK configuration & binaries
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
+*.hprof
